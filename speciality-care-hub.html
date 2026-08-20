@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speciality Care Hub</title>
+<style>
+  :root {
+    --primary:#2563eb;
+    --primary-dark:#1d4ed8;
+    --text:#172033;
+    --muted:#64748b;
+    --bg:#f8fafc;
+    --card:#ffffff;
+    --border:#e2e8f0;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:Inter,Arial,sans-serif;
+    color:var(--text);
+    background:var(--bg);
+    line-height:1.6;
+  }
+  a{text-decoration:none;color:inherit}
+  header{
+    position:sticky;top:0;z-index:10;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border);
+  }
+  nav{
+    max-width:1150px;margin:auto;padding:16px 22px;
+    display:flex;align-items:center;justify-content:space-between;gap:20px;
+  }
+  .brand{font-size:22px;font-weight:800;color:var(--primary)}
+  .navlinks{display:flex;gap:24px;color:#475569;font-weight:600}
+  .navlinks a:hover{color:var(--primary)}
+  .btn{
+    display:inline-block;background:var(--primary);color:white;
+    padding:12px 20px;border-radius:10px;font-weight:700;
+    border:0;cursor:pointer;
+  }
+  .btn:hover{background:var(--primary-dark)}
+  .hero{
+    max-width:1150px;margin:auto;padding:90px 22px 70px;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center;
+  }
+  .eyebrow{color:var(--primary);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+  h1{font-size:clamp(40px,6vw,68px);line-height:1.05;margin:12px 0 20px}
+  .hero p{font-size:19px;color:var(--muted);max-width:650px}
+  .hero-actions{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+  .secondary{background:white;color:var(--text);border:1px solid var(--border)}
+  .hero-card{
+    background:linear-gradient(145deg,#dbeafe,#eff6ff);
+    border-radius:28px;padding:28px;min-height:340px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .medical-icon{
+    width:210px;height:210px;border-radius:50%;
+    background:white;display:flex;align-items:center;justify-content:center;
+    font-size:92px;box-shadow:0 20px 50px rgba(37,99,235,.15);
+  }
+  section{padding:70px 22px}
+  .container{max-width:1150px;margin:auto}
+  .section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+  .section-head h2{font-size:38px;margin:0 0 10px}
+  .section-head p{color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{
+    background:var(--card);border:1px solid var(--border);
+    border-radius:18px;padding:26px;
+    box-shadow:0 8px 25px rgba(15,23,42,.04);
+  }
+  .card-icon{
+    width:52px;height:52px;border-radius:14px;
+    background:#eff6ff;color:var(--primary);
+    display:grid;place-items:center;font-size:25px;margin-bottom:18px;
+  }
+  .card h3{margin:0 0 8px;font-size:21px}
+  .card p{margin:0;color:var(--muted)}
+  .about{background:white}
+  .about-box{
+    display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;
+  }
+  .about h2{font-size:40px;line-height:1.15;margin:0 0 15px}
+  .checks{padding:0;list-style:none}
+  .checks li{margin:13px 0;color:#475569}
+  .checks li::before{content:"✓";color:var(--primary);font-weight:900;margin-right:10px}
+  .contact{
+    background:#0f172a;color:white;
+  }
+  .contact .section-head p{color:#cbd5e1}
+  form{max-width:700px;margin:auto;display:grid;gap:14px}
+  input,textarea{
+    width:100%;padding:14px 16px;border-radius:10px;
+    border:1px solid #334155;background:#1e293b;color:white;font:inherit;
+  }
+  textarea{min-height:130px;resize:vertical}
+  footer{padding:25px 22px;text-align:center;color:#64748b;background:white}
+  @media(max-width:800px){
+    .navlinks{display:none}
+    .hero,.about-box{grid-template-columns:1fr}
+    .grid{grid-template-columns:1fr}
+    .hero{padding-top:60px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="brand" href="#">Speciality Care Hub</a>
+    <div class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn" href="#contact">Get Started</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Specialist healthcare</div>
+      <h1>Care that puts you first.</h1>
+      <p>
+        Speciality Care Hub connects patients with focused, professional
+        healthcare services through a simple and patient-friendly experience.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="#services">Explore Services</a>
+        <a class="btn secondary" href="#contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="medical-icon">✚</div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>Our Services</h2>
+        <p>Focused care designed around the needs of every patient.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-icon">🩺</div>
+          <h3>Specialist Consultation</h3>
+          <p>Professional consultations with a focus on accurate assessment and personalised care.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">❤</div>
+          <h3>Patient Care</h3>
+          <p>Supportive, patient-centred care throughout your healthcare journey.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">⌁</div>
+          <h3>Health Guidance</h3>
+          <p>Clear guidance and practical information to help you make informed decisions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-box">
+      <div>
+        <div class="eyebrow">Why choose us</div>
+        <h2>Simple, professional and patient-focused.</h2>
+        <p>
+          We aim to make access to speciality healthcare clearer and more convenient,
+          while keeping the patient experience at the centre of every interaction.
+        </p>
+      </div>
+      <ul class="checks">
+        <li>Patient-first approach</li>
+        <li>Clear and transparent communication</li>
+        <li>Focused speciality services</li>
+        <li>Convenient enquiry process</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-head">
+      <h2>Get in Touch</h2>
+      <p>Send an enquiry and our team can get back to you.</p>
+    </div>
+    <form onsubmit="event.preventDefault(); alert('Thank you! Your enquiry has been received.');">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Email address" required>
+      <input type="tel" placeholder="Phone number">
+      <textarea placeholder="How can we help?"></textarea>
+      <button class="btn" type="submit">Send Enquiry</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  © 2026 Speciality Care Hub. All rights reserved.
+</footer>
+
+</body>
+</html>
